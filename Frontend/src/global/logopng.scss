@@ -1,0 +1,11 @@
+.logo {
+  height: 80px; 
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  height: 100%;
+  width: auto; // maintain aspect ratio
+  object-fit: contain;
+}

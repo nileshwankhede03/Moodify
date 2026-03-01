@@ -1,0 +1,29 @@
+@use '../../../global/logopng.scss';
+
+.nav-bar {
+  background: #0f172a;
+  padding: 0.8rem 2rem;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+
+.nav-links a.active {
+  color: #7c3aed;
+  padding-bottom: 4px;
+}
