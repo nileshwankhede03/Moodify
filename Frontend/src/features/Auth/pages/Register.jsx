@@ -1,7 +1,13 @@
+import { useState } from 'react';
 import '../style/form.scss';
 import { NavLink } from 'react-router-dom';
 
 const Register = () => {
+
+  const [username, setUsername] = useState("");
+  const [password, setPassword] = useState("");
+  const [email, setEmail] = useState("");
+
   return (
     <main>
       <div className="form-container">
@@ -10,6 +16,8 @@ const Register = () => {
           {/* Username */}
           <div className="input-group">
             <input
+              onChange={(e)=>{setUsername(e.target.value)}}
+              value={username}
               type="text"
               name="username"
               id="username"
@@ -22,6 +30,8 @@ const Register = () => {
           {/* Email */}
           <div className="input-group">
             <input
+              onChange={(e)=>{setEmail(e.target.value)}}
+              value={email}
               type="email"
               name="email"
               id="email"
@@ -34,6 +44,8 @@ const Register = () => {
           {/* Password */}
           <div className="input-group">
             <input
+              onChange={(e)=>{setPassword(e.target.value)}}
+              value={password}
               type="password"
               name="password"
               id="password"
